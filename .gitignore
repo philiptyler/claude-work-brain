@@ -1,0 +1,18 @@
+.obsidian/workspace*
+.trash/
+.venv/
+__pycache__/
+.pytest_cache/
+.claude/settings.local.json
+.DS_Store
+# Your people directory export holds coworkers' names and emails: keep it on this laptop
+directory.tsv
+directory.txt
+directory.csv
+# Local-only notes: never committed or pushed to the backup remote
+private/
+# Secrets never belong in the repo
+.env
+.env.*
+*.pem
+*.key

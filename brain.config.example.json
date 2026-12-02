@@ -1,0 +1,20 @@
+{
+  "owner": {
+    "name": "Your Name",
+    "role": "Software Engineer",
+    "team": "Platform",
+    "organization": "Example Co"
+  },
+  "work_email_domains": ["example.com"],
+  "guard": {
+    "healthcare": true
+  },
+  "directory": {
+    "file": "directory.tsv",
+    "priority_titles": ["Platform"]
+  },
+  "github": {
+    "pr_sync": true,
+    "login_suffix": ""
+  }
+}

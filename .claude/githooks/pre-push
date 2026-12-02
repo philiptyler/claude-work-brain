@@ -1,0 +1,3 @@
+#!/bin/sh
+# Refuse the push if any commit being pushed has PHI-flagged or untagged PHI-like text in a note.
+exec python3 "$(dirname "$0")/../hooks/push_guard.py" "$1"

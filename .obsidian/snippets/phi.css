@@ -1,0 +1,13 @@
+/* Highlight values tagged <span class="phi" data-phi="TYPE">. */
+span.phi {
+  background-color: rgba(230, 60, 60, 0.15);
+  border-bottom: 1px dashed rgba(230, 60, 60, 0.8);
+  border-radius: 3px;
+  padding: 0 2px;
+}
+span.phi::before {
+  content: "⚑ " attr(data-phi) " ";
+  font-size: 0.7em;
+  font-weight: 600;
+  color: rgb(200, 40, 40);
+}
